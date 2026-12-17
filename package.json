@@ -1,0 +1,14 @@
+{
+  "name": "bramblewing",
+  "version": "1.0.0",
+  "description": "Bramblewing: an original browser arcade game. A dragonfly nibbles through a bramble hedge to bring down the Rotcap.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:single": "node tools/build-single.js dist/bramblewing.html"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
